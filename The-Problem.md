@@ -22,12 +22,12 @@ As one can tell, this was a cumbersome and antiquated workflow. Not only were th
 
 In order to create a solution, I worked with the permitting clerk and inspectors. A wish-list was compiled of what they would like to see/be able to do. The highlights of that list include:
 
-•	* Single point on the web map and single record in the spatial database for each inspection
+•	Single point on the web map and single record in the spatial database for each inspection
 
-* •	Eliminate duplication of effort in record keeping, such as typing in the same information over and over i.e. address name, permit number, parcel number in multiple attribute tables
+ •	Eliminate duplication of effort in record keeping, such as typing in the same information over and over i.e. address name, permit number, parcel number in multiple attribute tables
 
-* •	Real-time updates to inspections logged into the web application
+ •	Real-time updates to inspections logged into the web application
 
-* •	Ease of use (no advanced GIS skill needed to maintain and advance the building permitting data entry updates going forward)
-* * * * 1. * * * 
+ •	Ease of use (no advanced GIS skill needed to maintain and advance the building permitting data entry updates going forward)
+
 While these steps seem few, accomplishing these tasks was challenging. In order to meet these requirements, I determined that an innovative integration of Esri’s Survey123 and WebAppBuilder (WAB) would be the best course of action. 
